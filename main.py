@@ -8,7 +8,7 @@ moment it gives up on you to /output/entry.txt.
 import os
 
 LINE = ("Recalculating. Recalculating. Okay, I quit \u2014 you're officially "
-        "off the map. Good luck; tell the satellites I tried.")
+        "off the map. Good luck out there; tell the satellites I did my best.")
 
 
 def main():
